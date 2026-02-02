@@ -1,0 +1,201 @@
+_id,age,gender,height_cm,weight_kg,activityLevel,illnesses,daily_calories_limit,daily_protein_limit,daily_carbs_limit,daily_fat_limit,daily_sugar_limit,daily_fiber_limit,calories_consumed,protein_consumed,carbs_consumed,fat_consumed,sugar_consumed,fiber_consumed,target
+1,28,Male,182,78,Very Active,None,2800,180,315,90,50,35,2750,175,310,88,45,34,Healthy
+2,45,Female,160,92,Sedentary,Type 2 Diabetes;Obesity,1600,100,180,50,25,25,2400,80,300,95,80,10,Unhealthy
+3,34,Male,175,82,Moderately Active,None,2500,160,280,80,45,30,2650,150,300,90,55,22,Moderate
+4,52,Female,165,68,Lightly Active,Hypertension,1900,110,220,60,30,28,2100,100,250,70,40,20,Moderate
+5,22,Female,168,60,Very Active,None,2300,140,260,75,40,30,2250,138,255,72,35,32,Healthy
+6,60,Male,178,105,Sedentary,Heart Disease;Hypertension,2000,130,220,65,30,30,3100,110,380,120,90,12,Unhealthy
+7,30,Male,180,76,Active,None,2700,170,300,85,50,35,2680,168,295,82,48,36,Healthy
+8,41,Female,158,88,Sedentary,Obesity,1500,90,170,50,25,25,2350,75,290,95,85,8,Unhealthy
+9,36,Male,185,90,Moderately Active,None,2800,180,310,90,55,35,2950,170,340,100,65,25,Moderate
+10,29,Female,162,54,Active,None,2100,120,240,70,35,28,2080,122,235,68,30,30,Healthy
+11,55,Male,172,98,Sedentary,Type 2 Diabetes,1800,120,200,60,25,30,2900,90,350,115,100,15,Unhealthy
+12,24,Male,179,72,Extra Active,None,3000,190,340,95,60,38,2980,188,335,92,55,40,Healthy
+13,48,Female,164,75,Lightly Active,High Cholesterol,1700,100,200,55,30,28,2050,90,240,80,50,18,Moderate
+14,33,Female,170,64,Moderately Active,None,2200,130,250,70,40,30,2180,128,245,68,38,31,Healthy
+15,62,Male,175,110,Sedentary,Heart Disease;Obesity,1900,120,210,60,25,30,3300,100,400,135,110,10,Unhealthy
+16,27,Male,183,80,Very Active,None,2900,185,330,90,55,36,2850,182,320,88,50,35,Healthy
+17,39,Female,155,82,Sedentary,Hypertension,1400,85,160,45,25,25,2100,70,260,85,70,12,Unhealthy
+18,50,Male,180,95,Lightly Active,High Cholesterol,2400,150,270,80,40,32,2700,130,310,100,60,20,Moderate
+19,31,Female,167,59,Active,None,2250,135,255,75,40,30,2220,132,250,72,38,32,Healthy
+20,44,Male,176,102,Sedentary,Obesity;Sleep Apnea,2100,140,230,70,30,30,3400,120,420,140,120,14,Unhealthy
+21,26,Male,188,85,Very Active,None,3200,200,360,100,60,40,3150,195,355,98,58,42,Healthy
+22,58,Female,161,90,Sedentary,Type 2 Diabetes,1550,95,175,50,20,25,2500,80,310,100,95,9,Unhealthy
+23,37,Male,174,86,Moderately Active,None,2600,165,290,85,50,32,2800,155,320,95,65,24,Moderate
+24,32,Female,169,62,Active,None,2300,140,260,75,40,30,2280,138,255,73,36,33,Healthy
+25,49,Male,177,108,Sedentary,Hypertension;Obesity,2000,130,220,65,30,30,3250,110,390,130,105,15,Unhealthy
+26,23,Female,163,55,Extra Active,None,2400,150,270,80,45,32,2380,148,265,78,42,34,Healthy
+27,42,Male,181,92,Lightly Active,High Cholesterol,2500,160,280,85,45,32,2850,140,330,110,70,22,Moderate
+28,56,Female,159,85,Sedentary,Obesity,1450,90,165,45,25,25,2200,75,270,90,80,10,Unhealthy
+29,29,Male,184,79,Very Active,None,3000,190,340,95,55,38,2960,185,335,92,52,39,Healthy
+30,46,Female,166,72,Moderately Active,Asthma,1800,110,210,60,35,28,1950,105,230,68,45,25,Moderate
+31,35,Male,178,84,Active,None,2700,170,300,90,50,34,2750,165,310,92,55,30,Healthy
+32,65,Female,154,88,Sedentary,Heart Disease;Type 2 Diabetes,1350,85,155,40,20,25,2300,70,280,95,85,8,Unhealthy
+33,38,Male,182,96,Sedentary,None,2400,150,270,80,40,30,2900,130,340,115,80,18,Unhealthy
+34,25,Female,171,65,Very Active,None,2500,155,280,85,45,32,2480,152,275,82,42,35,Healthy
+35,51,Male,175,100,Lightly Active,Hypertension,2200,140,240,75,35,30,2650,120,310,105,65,18,Moderate
+36,30,Female,160,52,Moderately Active,None,1900,110,220,60,35,25,1880,108,215,58,32,26,Healthy
+37,47,Male,186,115,Sedentary,Obesity,2300,145,260,75,30,35,3500,125,450,140,130,12,Unhealthy
+38,21,Male,176,70,Extra Active,None,3100,195,350,100,60,40,3080,190,345,98,58,42,Healthy
+39,53,Female,162,78,Lightly Active,High Cholesterol,1600,100,190,55,30,28,2000,90,240,75,55,20,Moderate
+40,34,Female,168,61,Active,None,2200,135,250,70,40,30,2190,132,245,68,38,32,Healthy
+41,59,Male,173,103,Sedentary,Type 2 Diabetes;Hypertension,1900,120,210,65,25,30,3000,100,370,120,95,14,Unhealthy
+42,27,Male,180,77,Very Active,None,2900,185,325,95,55,36,2880,180,320,92,52,38,Healthy
+43,43,Female,156,84,Sedentary,Obesity,1400,90,160,45,25,25,2150,70,265,90,75,10,Unhealthy
+44,36,Male,179,88,Moderately Active,None,2650,165,295,85,50,32,2850,155,325,100,68,22,Moderate
+45,31,Female,165,58,Active,None,2150,130,245,70,35,28,2120,128,240,68,34,30,Healthy
+46,54,Male,177,112,Sedentary,Heart Disease;Obesity,2100,135,230,70,30,30,3400,110,410,145,115,12,Unhealthy
+47,26,Female,170,66,Very Active,None,2450,150,275,80,45,32,2420,148,270,78,42,34,Healthy
+48,40,Male,183,94,Lightly Active,High Cholesterol,2600,160,290,85,45,32,3000,140,340,115,75,20,Moderate
+49,33,Male,175,74,Active,None,2600,160,290,85,50,34,2580,158,285,82,48,35,Healthy
+50,61,Female,158,91,Sedentary,Type 2 Diabetes,1450,90,165,50,20,25,2400,75,295,95,90,8,Unhealthy
+51,29,Male,182,80,Extra Active,None,3200,200,360,105,60,40,3150,195,355,102,58,42,Healthy
+52,48,Female,164,80,Lightly Active,Hypertension,1700,105,200,55,30,28,2100,95,250,75,50,18,Moderate
+53,24,Female,167,60,Active,None,2200,135,250,75,40,30,2180,132,245,72,38,32,Healthy
+54,57,Male,176,106,Sedentary,Obesity;Sleep Apnea,2000,130,220,65,30,30,3300,110,400,135,110,14,Unhealthy
+55,35,Male,185,86,Moderately Active,None,2900,180,320,95,55,36,3100,170,350,110,70,25,Moderate
+56,22,Male,178,73,Very Active,None,3000,190,340,95,55,38,2950,188,335,92,52,40,Healthy
+57,46,Female,160,86,Sedentary,Obesity,1500,95,170,50,25,25,2300,80,285,95,85,9,Unhealthy
+58,32,Male,180,82,Active,None,2800,175,315,90,50,35,2780,172,310,88,48,36,Healthy
+59,64,Male,174,98,Sedentary,Heart Disease;Hypertension,1850,115,205,60,25,30,2900,100,360,115,95,12,Unhealthy
+60,28,Female,166,63,Extra Active,None,2400,150,270,80,45,32,2380,148,265,78,42,34,Healthy
+61,39,Male,181,95,Lightly Active,High Cholesterol,2550,160,285,85,45,32,2950,140,335,120,75,20,Moderate
+62,50,Female,162,88,Sedentary,Type 2 Diabetes,1550,95,175,50,20,25,2450,80,305,100,92,10,Unhealthy
+63,31,Male,176,75,Active,None,2700,165,300,90,50,34,2680,162,295,88,48,35,Healthy
+64,44,Female,155,75,Moderately Active,Asthma,1850,115,215,60,35,28,2150,105,250,75,55,22,Moderate
+65,25,Male,188,88,Very Active,None,3300,210,370,105,60,42,3250,205,365,102,58,44,Healthy
+66,55,Male,172,100,Sedentary,Obesity,1900,120,210,65,30,30,3100,100,380,125,100,15,Unhealthy
+67,37,Female,168,64,Active,None,2250,140,255,75,40,30,2220,138,250,72,38,32,Healthy
+68,41,Male,179,90,Lightly Active,None,2500,155,280,80,45,32,2750,145,310,100,65,24,Moderate
+69,60,Female,157,84,Sedentary,Hypertension,1400,90,160,45,25,25,2100,75,260,85,75,10,Unhealthy
+70,23,Male,183,78,Very Active,None,3000,190,340,95,55,38,2960,188,335,92,52,40,Healthy
+71,36,Female,164,70,Moderately Active,None,2000,125,230,65,35,28,2200,115,255,75,50,22,Moderate
+72,49,Male,175,105,Sedentary,Type 2 Diabetes;Obesity,2100,135,230,70,30,30,3350,115,415,140,115,14,Unhealthy
+73,30,Female,170,60,Extra Active,None,2500,155,280,85,45,32,2480,152,275,82,42,35,Healthy
+74,52,Male,177,96,Lightly Active,High Cholesterol,2300,145,260,75,40,30,2750,130,315,105,70,20,Moderate
+75,27,Female,161,56,Active,None,2100,130,240,70,35,28,2080,128,235,68,34,30,Healthy
+76,58,Male,182,110,Sedentary,Heart Disease;Obesity,2200,140,240,75,30,30,3500,120,430,150,120,12,Unhealthy
+77,34,Male,180,80,Very Active,None,2900,180,325,95,55,36,2850,178,320,92,50,38,Healthy
+78,45,Female,159,82,Sedentary,Obesity,1500,95,170,50,25,25,2250,80,280,95,85,9,Unhealthy
+79,38,Male,176,88,Moderately Active,None,2600,160,290,85,50,32,2850,150,325,100,70,24,Moderate
+80,21,Female,165,59,Active,None,2200,135,250,75,40,30,2180,132,245,72,38,32,Healthy
+81,63,Male,173,94,Sedentary,Hypertension,1800,115,200,60,25,30,2800,100,340,110,90,14,Unhealthy
+82,29,Male,186,84,Extra Active,None,3300,210,370,105,60,42,3250,205,365,102,58,44,Healthy
+83,47,Female,156,76,Lightly Active,Asthma,1650,100,195,55,30,28,1950,90,230,75,50,20,Moderate
+84,33,Male,178,76,Very Active,None,2950,185,330,95,55,38,2900,182,325,92,52,40,Healthy
+85,53,Male,174,102,Sedentary,Type 2 Diabetes,1900,120,210,65,25,30,3050,105,375,120,100,15,Unhealthy
+86,26,Female,169,65,Active,None,2300,145,260,75,40,30,2280,142,255,73,36,33,Healthy
+87,42,Male,184,98,Lightly Active,High Cholesterol,2600,160,290,85,45,32,3050,145,350,125,80,20,Moderate
+88,56,Female,155,86,Sedentary,Obesity;Sleep Apnea,1400,90,160,45,25,25,2200,75,270,90,80,8,Unhealthy
+89,35,Male,181,82,Very Active,None,3000,190,340,95,55,38,2960,188,335,92,52,40,Healthy
+90,31,Female,163,68,Moderately Active,None,2000,125,230,65,35,28,2150,115,250,75,50,24,Moderate
+91,48,Male,175,100,Sedentary,Hypertension,2100,135,230,70,30,30,3200,115,390,130,105,14,Unhealthy
+92,24,Female,172,62,Extra Active,None,2550,160,285,85,45,34,2500,158,280,82,42,36,Healthy
+93,39,Male,178,92,Lightly Active,None,2400,150,270,80,40,30,2700,135,305,100,65,22,Moderate
+94,62,Female,160,90,Sedentary,Heart Disease;Type 2 Diabetes,1450,95,165,50,20,25,2350,80,290,95,85,8,Unhealthy
+95,28,Male,185,86,Active,None,2900,180,320,95,55,36,2880,178,315,92,52,38,Healthy
+96,51,Male,172,96,Sedentary,Obesity,1950,125,215,65,30,30,3100,110,380,125,100,15,Unhealthy
+97,32,Female,166,57,Very Active,None,2350,150,265,75,40,32,2320,148,260,72,38,34,Healthy
+98,43,Male,180,104,Sedentary,High Cholesterol;Obesity,2200,140,240,75,30,30,3400,120,420,145,115,12,Unhealthy
+99,37,Male,176,84,Moderately Active,None,2650,165,295,85,50,32,2850,155,325,100,70,24,Moderate
+100,22,Female,164,55,Active,None,2150,130,245,70,35,28,2120,128,240,68,34,30,Healthy
+101,54,Male,179,93,Lightly Active,Hypertension,2350,145,260,80,40,30,2750,130,315,110,75,20,Moderate
+102,29,Female,168,66,Extra Active,None,2500,155,280,85,45,32,2480,152,275,82,42,35,Healthy
+103,65,Male,174,108,Sedentary,Type 2 Diabetes;Heart Disease,1900,120,210,65,25,30,3250,105,395,135,110,12,Unhealthy
+104,36,Male,183,79,Very Active,None,3050,195,345,100,60,40,3000,192,340,98,58,42,Healthy
+105,46,Female,158,80,Sedentary,Obesity,1450,90,165,45,25,25,2150,75,265,90,80,10,Unhealthy
+106,30,Male,177,88,Moderately Active,None,2700,170,300,90,55,34,2950,160,330,105,75,25,Moderate
+107,25,Female,162,53,Active,None,2050,125,235,65,35,28,2020,122,230,62,32,30,Healthy
+108,57,Male,175,99,Sedentary,Hypertension,2000,130,220,65,30,30,3000,110,370,120,95,14,Unhealthy
+109,33,Male,182,85,Very Active,None,3100,195,350,100,60,40,3050,192,345,98,58,42,Healthy
+110,41,Female,154,78,Lightly Active,High Cholesterol,1500,95,180,50,25,25,1900,85,225,70,50,20,Moderate
+111,27,Male,187,90,Active,None,3000,190,340,95,55,38,2960,188,335,92,52,40,Healthy
+112,61,Male,173,115,Sedentary,Obesity;Sleep Apnea,2000,130,220,65,30,30,3450,115,425,150,120,12,Unhealthy
+113,38,Female,167,69,Moderately Active,None,2150,135,240,70,35,30,2300,125,260,80,50,24,Moderate
+114,23,Male,180,74,Extra Active,None,3200,205,360,105,60,42,3150,202,355,102,58,44,Healthy
+115,49,Female,160,85,Sedentary,Type 2 Diabetes,1500,95,170,50,20,25,2300,80,285,95,85,9,Unhealthy
+116,35,Male,178,83,Very Active,None,2950,185,330,95,55,38,2900,182,325,92,52,40,Healthy
+117,53,Male,181,95,Lightly Active,Hypertension,2400,150,270,80,40,30,2800,135,320,110,75,20,Moderate
+118,26,Female,171,64,Active,None,2350,150,265,75,40,32,2320,148,260,72,38,34,Healthy
+119,59,Male,176,101,Sedentary,Heart Disease;Obesity,1950,125,215,65,30,30,3200,110,390,130,105,14,Unhealthy
+120,31,Male,185,81,Very Active,None,3150,200,355,100,60,40,3100,198,350,98,58,42,Healthy
+121,44,Female,156,74,Moderately Active,Asthma,1750,110,205,60,30,28,2000,100,235,70,50,22,Moderate
+122,50,Male,179,107,Sedentary,Type 2 Diabetes;Hypertension,2100,135,230,70,30,30,3300,115,405,140,115,12,Unhealthy
+123,28,Female,165,58,Extra Active,None,2400,150,270,80,45,32,2380,148,265,78,42,34,Healthy
+124,40,Male,174,89,Lightly Active,High Cholesterol,2350,145,260,80,40,30,2750,130,315,110,70,20,Moderate
+125,55,Female,159,89,Sedentary,Obesity,1450,90,165,45,25,25,2250,75,275,95,85,9,Unhealthy
+126,24,Male,182,78,Active,None,2850,180,315,90,50,36,2820,178,310,88,48,38,Healthy
+127,64,Female,153,82,Sedentary,Heart Disease,1300,85,150,40,20,25,2050,70,250,85,75,10,Unhealthy
+128,34,Male,188,87,Very Active,None,3200,205,360,105,60,42,3150,202,355,102,58,44,Healthy
+129,47,Male,177,94,Lightly Active,None,2500,155,280,80,45,32,2850,140,325,105,75,22,Moderate
+130,29,Female,167,61,Active,None,2200,135,250,70,40,30,2180,132,245,68,38,32,Healthy
+131,56,Male,175,104,Sedentary,Type 2 Diabetes;Obesity,1950,125,215,65,30,30,3150,110,385,130,110,14,Unhealthy
+132,32,Male,181,83,Moderately Active,None,2750,175,305,90,50,34,2900,165,325,100,65,26,Moderate
+133,21,Male,178,72,Extra Active,None,3100,195,350,100,60,40,3050,192,345,98,58,42,Healthy
+134,52,Female,162,92,Sedentary,Obesity;Hypertension,1500,95,170,50,25,25,2400,80,295,100,90,8,Unhealthy
+135,37,Male,184,88,Very Active,None,3000,190,340,95,55,38,2960,188,335,92,52,40,Healthy
+136,45,Male,173,91,Lightly Active,High Cholesterol,2400,150,270,80,40,30,2800,135,320,115,75,20,Moderate
+137,27,Female,169,63,Active,None,2250,140,255,75,40,30,2220,138,250,72,38,32,Healthy
+138,60,Male,179,112,Sedentary,Heart Disease;Obesity,2100,135,230,70,30,30,3350,115,415,145,115,12,Unhealthy
+139,33,Female,164,72,Moderately Active,None,2050,125,235,65,35,28,2250,115,260,80,55,22,Moderate
+140,25,Male,186,82,Extra Active,None,3250,210,365,105,60,42,3200,208,360,102,58,44,Healthy
+141,58,Female,157,87,Sedentary,Type 2 Diabetes,1450,90,165,45,20,25,2350,75,285,95,85,9,Unhealthy
+142,30,Male,180,79,Very Active,None,2950,185,330,95,55,38,2900,182,325,92,52,40,Healthy
+143,42,Female,166,76,Lightly Active,Asthma,1800,115,210,60,35,28,2100,105,245,75,50,22,Moderate
+144,22,Male,175,71,Active,None,2800,175,315,90,50,36,2780,172,310,88,48,38,Healthy
+145,51,Male,177,109,Sedentary,Obesity;Sleep Apnea,2050,130,225,70,30,30,3300,110,400,140,110,14,Unhealthy
+146,36,Female,161,55,Active,None,2000,125,230,65,35,28,1980,122,225,62,32,30,Healthy
+147,49,Male,183,97,Lightly Active,Hypertension,2550,160,285,85,45,32,2950,140,335,115,75,20,Moderate
+148,63,Female,155,85,Sedentary,Heart Disease,1350,85,155,40,20,25,2150,70,265,90,80,8,Unhealthy
+149,26,Male,185,84,Very Active,None,3100,195,350,100,60,40,3050,192,345,98,58,42,Healthy
+150,39,Female,163,73,Moderately Active,None,2100,130,240,70,35,30,2300,120,265,80,55,24,Moderate
+151,29,Male,183,82,Very Active,None,3000,190,340,95,55,38,2950,188,335,92,52,40,Healthy
+152,54,Female,160,88,Sedentary,Obesity;Type 2 Diabetes,1500,95,170,50,20,25,2400,80,300,95,90,9,Unhealthy
+153,35,Male,177,85,Moderately Active,None,2700,170,300,90,50,34,2850,155,320,100,65,25,Moderate
+154,42,Female,165,75,Lightly Active,Asthma,1800,110,210,60,30,28,2150,100,245,75,55,20,Moderate
+155,23,Female,168,59,Extra Active,None,2450,150,275,80,45,32,2420,148,270,78,42,35,Healthy
+156,61,Male,175,103,Sedentary,Heart Disease;Hypertension,1950,125,215,65,30,30,3200,110,390,130,105,14,Unhealthy
+157,31,Male,180,78,Active,None,2850,180,315,90,50,36,2820,178,310,88,48,38,Healthy
+158,48,Male,182,98,Lightly Active,High Cholesterol,2500,155,280,80,45,32,2950,140,335,115,75,20,Moderate
+159,57,Female,156,84,Sedentary,Obesity,1450,90,165,45,25,25,2200,75,270,90,80,10,Unhealthy
+160,26,Male,186,83,Very Active,None,3100,195,350,100,60,40,3050,192,345,98,58,42,Healthy
+161,38,Female,162,70,Moderately Active,None,2050,125,235,65,35,28,2250,115,255,80,50,22,Moderate
+162,50,Male,178,105,Sedentary,Type 2 Diabetes;Obesity,2000,130,220,65,30,30,3350,115,410,140,115,12,Unhealthy
+163,33,Male,175,75,Active,None,2750,170,305,90,50,34,2700,168,300,88,48,36,Healthy
+164,22,Female,164,56,Extra Active,None,2350,145,260,75,40,32,2320,142,255,72,38,34,Healthy
+165,45,Male,176,93,Lightly Active,Hypertension,2400,150,270,80,40,30,2800,135,315,110,70,20,Moderate
+166,64,Female,154,80,Sedentary,Heart Disease,1350,85,155,40,20,25,2100,70,260,85,75,10,Unhealthy
+167,28,Male,184,85,Very Active,None,3000,190,340,95,55,38,2960,188,335,92,52,40,Healthy
+168,40,Female,167,78,Lightly Active,None,1900,115,215,60,35,28,2200,105,250,75,55,22,Moderate
+169,53,Male,174,101,Sedentary,Obesity;Sleep Apnea,1950,125,215,65,30,30,3250,110,395,130,110,14,Unhealthy
+170,30,Female,161,54,Active,None,2050,125,235,65,35,28,2020,122,230,62,32,30,Healthy
+171,36,Male,181,90,Moderately Active,None,2700,165,300,90,50,34,2950,155,330,105,70,24,Moderate
+172,25,Male,188,89,Extra Active,None,3300,210,370,105,60,42,3250,205,365,102,58,44,Healthy
+173,59,Female,158,88,Sedentary,Type 2 Diabetes,1450,90,165,45,20,25,2300,75,280,95,85,9,Unhealthy
+174,32,Male,179,81,Very Active,None,2950,185,330,95,55,38,2900,182,325,92,52,40,Healthy
+175,47,Male,173,96,Lightly Active,High Cholesterol,2350,145,260,80,40,30,2750,130,310,110,75,20,Moderate
+176,24,Female,170,61,Active,None,2300,140,255,75,40,30,2280,138,250,72,38,32,Healthy
+177,56,Male,177,108,Sedentary,Obesity;Hypertension,2050,130,225,70,30,30,3400,115,415,145,115,12,Unhealthy
+178,39,Female,163,72,Moderately Active,None,2100,130,240,70,35,30,2350,120,265,80,60,22,Moderate
+179,29,Male,183,80,Very Active,None,3000,190,340,95,55,38,2960,188,335,92,52,40,Healthy
+180,62,Male,172,100,Sedentary,Heart Disease;Type 2 Diabetes,1850,115,205,60,25,30,3100,105,375,125,100,12,Unhealthy
+181,34,Female,166,58,Extra Active,None,2400,150,270,80,45,32,2380,148,265,78,42,34,Healthy
+182,44,Male,180,94,Lightly Active,High Cholesterol,2500,155,280,80,45,32,2900,140,330,110,70,20,Moderate
+183,52,Female,155,82,Sedentary,Obesity,1400,90,160,45,25,25,2150,75,260,90,80,10,Unhealthy
+184,27,Male,185,84,Active,None,3050,195,345,100,60,40,3000,192,340,98,58,42,Healthy
+185,41,Male,176,89,Moderately Active,None,2600,160,290,85,50,32,2850,150,320,100,65,24,Moderate
+186,21,Female,162,52,Very Active,None,2250,135,250,75,40,30,2220,132,245,72,38,32,Healthy
+187,55,Male,175,106,Sedentary,Type 2 Diabetes;Obesity,1950,125,215,65,30,30,3300,110,400,135,110,14,Unhealthy
+188,37,Female,169,67,Active,None,2200,135,245,70,40,30,2180,132,240,68,36,32,Healthy
+189,49,Male,182,99,Lightly Active,Hypertension,2600,160,290,85,45,32,3050,145,345,120,80,20,Moderate
+190,60,Female,159,86,Sedentary,Heart Disease,1450,95,165,50,20,25,2250,80,280,95,85,9,Unhealthy
+191,33,Male,178,79,Very Active,None,2950,185,330,95,55,38,2900,182,325,92,52,40,Healthy
+192,43,Female,165,77,Moderately Active,Asthma,1850,115,215,60,35,28,2100,105,245,75,50,22,Moderate
+193,26,Male,187,91,Extra Active,None,3200,205,360,105,60,42,3150,202,355,102,58,44,Healthy
+194,51,Male,174,104,Sedentary,Obesity;Sleep Apnea,2000,130,220,65,30,30,3250,110,390,130,110,14,Unhealthy
+195,35,Female,164,62,Active,None,2100,130,235,70,35,30,2080,128,230,68,34,30,Healthy
+196,58,Male,178,97,Lightly Active,High Cholesterol,2450,150,275,80,40,30,2900,135,330,115,75,20,Moderate
+197,30,Male,181,83,Very Active,None,2900,180,325,95,55,36,2850,178,320,92,50,38,Healthy
+198,46,Female,157,83,Sedentary,Type 2 Diabetes,1500,95,170,50,20,25,2350,80,290,95,90,9,Unhealthy
+199,28,Male,176,73,Active,None,2750,170,305,90,50,34,2720,168,300,88,48,36,Healthy
+200,65,Male,173,110,Sedentary,Heart Disease;Obesity,1900,120,210,65,25,30,3400,105,410,140,115,12,Unhealthy
