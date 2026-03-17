@@ -1,7 +1,3 @@
-Here’s a polished version of your README content, keeping your style and structure intact but making it cleaner, more professional, and easier to read. I’ve kept all your emojis, headings, and structure mostly the same. You can copy-paste this directly into `README.md`:
-
----
-
 # Foodify: AI & Analytics Core 🥗📊
 
 > **Hackathon Module (AI/ML Part)**: Intelligent Health Status Prediction, Geospatial Analytics, and Computer Vision Portion Estimator.
